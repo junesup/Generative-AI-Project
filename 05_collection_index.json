@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "compiled_at": "2026-11-28",
+  "region_scope": {
+    "busan": "부산",
+    "gangneung": "강릉",
+    "yeosu": "여수",
+    "jeonju": "전주",
+    "andong": "안동",
+    "danyang": "단양"
+  },
+  "monthly_region_coverage": [
+    {
+      "category": "해산물",
+      "month": 1,
+      "core_region_count": 1,
+      "region_count_with_new_evidence": 1,
+      "regions": [
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 2,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "gangneung",
+        "yeosu"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "해산물",
+      "month": 3,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 4,
+      "core_region_count": 1,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 5,
+      "core_region_count": 1,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 6,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 7,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 8,
+      "core_region_count": 4,
+      "region_count_with_new_evidence": 4,
+      "regions": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "andong"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "해산물",
+      "month": 9,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "해산물",
+      "month": 10,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "yeosu",
+        "andong"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "해산물",
+      "month": 11,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "gangneung",
+        "yeosu"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "해산물",
+      "month": 12,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "gangneung",
+        "yeosu"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 1,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "채소/나물",
+      "month": 2,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "채소/나물",
+      "month": 3,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "busan",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "채소/나물",
+      "month": 4,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "yeosu",
+        "danyang"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 5,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "yeosu",
+        "danyang"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 6,
+      "core_region_count": 3,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "gangneung",
+        "yeosu",
+        "danyang"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 7,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "yeosu",
+        "jeonju"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "채소/나물",
+      "month": 8,
+      "core_region_count": 1,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "gangneung",
+        "yeosu",
+        "jeonju"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 9,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "gangneung",
+        "yeosu"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "채소/나물",
+      "month": 10,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "gangneung",
+        "yeosu",
+        "danyang"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 11,
+      "core_region_count": 2,
+      "region_count_with_new_evidence": 4,
+      "regions": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "danyang"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "채소/나물",
+      "month": 12,
+      "core_region_count": 1,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "busan",
+        "gangneung",
+        "yeosu"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "과일",
+      "month": 1,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 2,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 3,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 4,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 5,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 6,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "jeonju",
+        "danyang"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 7,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "jeonju",
+        "danyang"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 8,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 2,
+      "regions": [
+        "jeonju",
+        "danyang"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 9,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 3,
+      "regions": [
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "meets_three_region_target": true
+    },
+    {
+      "category": "과일",
+      "month": 10,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 1,
+      "regions": [
+        "jeonju"
+      ],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 11,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    },
+    {
+      "category": "과일",
+      "month": 12,
+      "core_region_count": 0,
+      "region_count_with_new_evidence": 0,
+      "regions": [],
+      "meets_three_region_target": false
+    }
+  ]
+}

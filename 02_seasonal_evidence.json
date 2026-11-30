@@ -1,0 +1,1708 @@
+{
+  "schema_version": "1.0",
+  "compiled_at": "2026-11-28",
+  "region_scope": {
+    "busan": "부산",
+    "gangneung": "강릉",
+    "yeosu": "여수",
+    "jeonju": "전주",
+    "andong": "안동",
+    "danyang": "단양"
+  },
+  "categories": [
+    "해산물",
+    "채소/나물",
+    "과일"
+  ],
+  "count": 94,
+  "by_region": [
+    {
+      "region_id": "busan",
+      "region_name": "부산",
+      "count": 9,
+      "records": [
+        {
+          "evidence_id": "season-001",
+          "region_id": "busan",
+          "ingredient_name": "딸기",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_harvest_experience",
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            12
+          ],
+          "timing_detail": "12월~5월",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "기장군 철마면 베리굿농장이 운영하는 딸기 수확 체험 기간",
+          "source_urls": [
+            "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000604003007000"
+          ]
+        },
+        {
+          "evidence_id": "season-002",
+          "region_id": "busan",
+          "ingredient_name": "딸기",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_harvest_experience",
+          "months": [
+            3,
+            4,
+            5
+          ],
+          "timing_detail": "3월~5월 말",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "기장군 장안읍 기룡리 체험농장의 딸기 프로그램 운영 기간",
+          "source_urls": [
+            "https://www.gijang.go.kr/agri/index.gijang?menuCd=DOM_000000604003012000"
+          ]
+        },
+        {
+          "evidence_id": "season-003",
+          "region_id": "busan",
+          "ingredient_name": "고구마",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_harvest_experience",
+          "months": [
+            9,
+            10,
+            11
+          ],
+          "timing_detail": "9월~11월",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "기장군 철마면 베리굿농장이 안내하는 고구마 캐기 기간",
+          "source_urls": [
+            "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000604003007000"
+          ]
+        },
+        {
+          "evidence_id": "season-004",
+          "region_id": "busan",
+          "ingredient_name": "멸치",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_catch",
+          "months": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12
+          ],
+          "timing_detail": "봄멸치 2~6월, 가을멸치 9~12월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "부산시가 기장 대변항에서 안내한 봄·가을 멸치 어획기",
+          "source_urls": [
+            "https://www.busan.go.kr/depart/ahspeciality07"
+          ]
+        },
+        {
+          "evidence_id": "season-025",
+          "region_id": "busan",
+          "ingredient_name": "배추",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_shipping_season",
+          "months": [
+            3,
+            4,
+            5
+          ],
+          "timing_detail": "봄배추 3~5월 출하",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "부산광역시 농업기술센터가 안내한 강서 배추 출하기",
+          "source_urls": [
+            "https://www.busan.go.kr/nongup/agri"
+          ]
+        },
+        {
+          "evidence_id": "season-026",
+          "region_id": "busan",
+          "ingredient_name": "배추",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_shipping_season",
+          "months": [
+            11,
+            12
+          ],
+          "timing_detail": "가을배추 11~12월 출하",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "부산광역시 농업기술센터가 안내한 강서 김장 배추 출하기",
+          "source_urls": [
+            "https://www.busan.go.kr/nongup/agri"
+          ]
+        },
+        {
+          "evidence_id": "season-078",
+          "region_id": "busan",
+          "ingredient_name": "딸기",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            2
+          ],
+          "timing_detail": "2월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=2&tabCode=1",
+            "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000604003007000"
+          ]
+        },
+        {
+          "evidence_id": "season-080",
+          "region_id": "busan",
+          "ingredient_name": "토마토",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            5
+          ],
+          "timing_detail": "5월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=5&tabCode=1",
+            "https://www.busan.go.kr/depart/ahproducts"
+          ]
+        },
+        {
+          "evidence_id": "season-093",
+          "region_id": "busan",
+          "ingredient_name": "고구마",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=12&tabCode=1",
+            "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000604003007000"
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "gangneung",
+      "region_name": "강릉",
+      "count": 9,
+      "records": [
+        {
+          "evidence_id": "season-005",
+          "region_id": "gangneung",
+          "ingredient_name": "배추",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area_and_harvest",
+          "months": [
+            8,
+            9,
+            10
+          ],
+          "timing_detail": "고랭지 작형 8~10월경",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "농식품부 공개 자료에서 강릉을 주산지 목록에 포함한 고랭지배추 작형",
+          "source_urls": [
+            "https://www.mafra.go.kr/bbs/mafra/71/250203/download.do"
+          ]
+        },
+        {
+          "evidence_id": "season-006",
+          "region_id": "gangneung",
+          "ingredient_name": "배추",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area_and_harvest",
+          "months": [
+            11,
+            12
+          ],
+          "timing_detail": "가을 작형 11~12월경",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "농식품부 공개 자료에서 강릉을 주산지 목록에 포함한 가을배추 작형",
+          "source_urls": [
+            "https://www.mafra.go.kr/bbs/mafra/71/250203/download.do"
+          ]
+        },
+        {
+          "evidence_id": "season-033",
+          "region_id": "gangneung",
+          "ingredient_name": "산딸기",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_experience_product",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "한국농어촌공사 웰촌의 강릉 복사꽃마을 과일 따기 프로그램 소개. 품목별 운영 월은 미표시.",
+          "source_urls": [
+            "https://www.welchon.com/web/lay1/program/S1T266C446/travel/experience/exp_all.do?cont_seq=7609"
+          ]
+        },
+        {
+          "evidence_id": "season-034",
+          "region_id": "gangneung",
+          "ingredient_name": "블루베리",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_experience_product",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "한국농어촌공사 웰촌의 강릉 복사꽃마을 과일 따기 프로그램 소개. 품목별 운영 월은 미표시.",
+          "source_urls": [
+            "https://www.welchon.com/web/lay1/program/S1T266C446/travel/experience/exp_all.do?cont_seq=7609"
+          ]
+        },
+        {
+          "evidence_id": "season-035",
+          "region_id": "gangneung",
+          "ingredient_name": "자두",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_experience_product",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "한국농어촌공사 웰촌의 강릉 복사꽃마을 과일 따기 프로그램 소개. 품목별 운영 월은 미표시.",
+          "source_urls": [
+            "https://www.welchon.com/web/lay1/program/S1T266C446/travel/experience/exp_all.do?cont_seq=7609"
+          ]
+        },
+        {
+          "evidence_id": "season-036",
+          "region_id": "gangneung",
+          "ingredient_name": "복숭아",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_experience_product",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "한국농어촌공사 웰촌의 강릉 복사꽃마을 과일 따기 프로그램 소개. 품목별 운영 월은 미표시.",
+          "source_urls": [
+            "https://www.welchon.com/web/lay1/program/S1T266C446/travel/experience/exp_all.do?cont_seq=7609"
+          ]
+        },
+        {
+          "evidence_id": "season-037",
+          "region_id": "gangneung",
+          "ingredient_name": "배",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_experience_product",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "한국농어촌공사 웰촌의 강릉 복사꽃마을 과일 따기 프로그램 소개. 품목별 운영 월은 미표시.",
+          "source_urls": [
+            "https://www.welchon.com/web/lay1/program/S1T266C446/travel/experience/exp_all.do?cont_seq=7609"
+          ]
+        },
+        {
+          "evidence_id": "season-038",
+          "region_id": "gangneung",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_experience_product",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "한국농어촌공사 웰촌의 강릉 복사꽃마을 과일 따기 프로그램 소개. 품목별 운영 월은 미표시.",
+          "source_urls": [
+            "https://www.welchon.com/web/lay1/program/S1T266C446/travel/experience/exp_all.do?cont_seq=7609"
+          ]
+        },
+        {
+          "evidence_id": "season-091",
+          "region_id": "gangneung",
+          "ingredient_name": "배추",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            11
+          ],
+          "timing_detail": "11월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=11&tabCode=1",
+            "https://www.mafra.go.kr/bbs/mafra/71/250203/download.do"
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "yeosu",
+      "region_name": "여수",
+      "count": 47,
+      "records": [
+        {
+          "evidence_id": "season-007",
+          "region_id": "yeosu",
+          "ingredient_name": "돌산갓",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            4,
+            5
+          ],
+          "timing_detail": "4월 중순~5월 상순",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수 농업기술센터의 봄 작형 수확기",
+          "source_urls": [
+            "https://www.yeosu.go.kr/agr/info/dolsangat/production"
+          ]
+        },
+        {
+          "evidence_id": "season-008",
+          "region_id": "yeosu",
+          "ingredient_name": "돌산갓",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            8,
+            9
+          ],
+          "timing_detail": "8월 상순~9월 상순",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수 농업기술센터의 여름 작형 수확기",
+          "source_urls": [
+            "https://www.yeosu.go.kr/agr/info/dolsangat/production"
+          ]
+        },
+        {
+          "evidence_id": "season-009",
+          "region_id": "yeosu",
+          "ingredient_name": "돌산갓",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            10,
+            11,
+            12
+          ],
+          "timing_detail": "10월 중순~12월 하순",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수 농업기술센터의 가을 작형 수확기",
+          "source_urls": [
+            "https://www.yeosu.go.kr/agr/info/dolsangat/production"
+          ]
+        },
+        {
+          "evidence_id": "season-010",
+          "region_id": "yeosu",
+          "ingredient_name": "굴구이",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_dish_recommendation",
+          "months": [
+            1,
+            2,
+            11,
+            12
+          ],
+          "timing_detail": "11월~2월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수 관광안내지도에 표시된 굴구이 추천 시기",
+          "source_urls": [
+            "https://m.yeosu.go.kr/tour/images/tour/download/tour_map_260304.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-011",
+          "region_id": "yeosu",
+          "ingredient_name": "전어회·구이",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_dish_recommendation",
+          "months": [
+            9,
+            10
+          ],
+          "timing_detail": "9월~10월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수 관광안내지도에 표시된 전어회·구이 추천 시기",
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/images/tour/download/tour_map_251111.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-012",
+          "region_id": "yeosu",
+          "ingredient_name": "유자",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "여수 농업기술센터의 유자차 소개에서 여수 돌산읍의 유자 원재료를 확인. 가공품 판매 기간은 제외.",
+          "source_urls": [
+            "https://www.yeosu.go.kr/agr/info/specialty?idx=142707&mode=view"
+          ]
+        },
+        {
+          "evidence_id": "season-027",
+          "region_id": "yeosu",
+          "ingredient_name": "새조개",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_catch",
+          "months": [
+            1,
+            2,
+            3
+          ],
+          "timing_detail": "1월~3월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수 관광문화 포털에 실린 여수 가막만 일대의 주요 어획 시기",
+          "source_urls": [
+            "https://m.yeosu.go.kr/tour/lodge_food/10tastes/egg_cockie"
+          ]
+        },
+        {
+          "evidence_id": "season-028",
+          "region_id": "yeosu",
+          "ingredient_name": "거문도 해풍쑥",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "dated_local_shipping",
+          "months": [
+            2,
+            3
+          ],
+          "timing_detail": "2026년 2월 중순~3월 하순",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "여수 농업기술센터 2026년 생쑥 출하 안내. 연도별 기상에 따라 변동.",
+          "source_urls": [
+            "https://www.yeosu.go.kr/agr/notice/press_release?idx=572409&mode=view"
+          ]
+        },
+        {
+          "evidence_id": "season-039",
+          "region_id": "yeosu",
+          "ingredient_name": "굴",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-040",
+          "region_id": "yeosu",
+          "ingredient_name": "김류",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-041",
+          "region_id": "yeosu",
+          "ingredient_name": "톳",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-042",
+          "region_id": "yeosu",
+          "ingredient_name": "물메기",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-043",
+          "region_id": "yeosu",
+          "ingredient_name": "갈치",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-044",
+          "region_id": "yeosu",
+          "ingredient_name": "꼬막",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-045",
+          "region_id": "yeosu",
+          "ingredient_name": "대구",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-046",
+          "region_id": "yeosu",
+          "ingredient_name": "조기",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-047",
+          "region_id": "yeosu",
+          "ingredient_name": "아귀",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-048",
+          "region_id": "yeosu",
+          "ingredient_name": "새조개",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-049",
+          "region_id": "yeosu",
+          "ingredient_name": "물미역",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-050",
+          "region_id": "yeosu",
+          "ingredient_name": "파래",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-051",
+          "region_id": "yeosu",
+          "ingredient_name": "굴",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            2
+          ],
+          "timing_detail": "2월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-052",
+          "region_id": "yeosu",
+          "ingredient_name": "톳",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            2
+          ],
+          "timing_detail": "2월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-053",
+          "region_id": "yeosu",
+          "ingredient_name": "새조개",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            2
+          ],
+          "timing_detail": "2월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-054",
+          "region_id": "yeosu",
+          "ingredient_name": "주꾸미",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            2
+          ],
+          "timing_detail": "2월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-055",
+          "region_id": "yeosu",
+          "ingredient_name": "도다리",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            3
+          ],
+          "timing_detail": "3월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-056",
+          "region_id": "yeosu",
+          "ingredient_name": "꽃게",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            4
+          ],
+          "timing_detail": "4월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-057",
+          "region_id": "yeosu",
+          "ingredient_name": "반장어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            4
+          ],
+          "timing_detail": "4월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-058",
+          "region_id": "yeosu",
+          "ingredient_name": "문어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            4
+          ],
+          "timing_detail": "4월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-059",
+          "region_id": "yeosu",
+          "ingredient_name": "전어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            5
+          ],
+          "timing_detail": "5월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-060",
+          "region_id": "yeosu",
+          "ingredient_name": "서대",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            6
+          ],
+          "timing_detail": "6월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-061",
+          "region_id": "yeosu",
+          "ingredient_name": "갯장어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            6
+          ],
+          "timing_detail": "6월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-062",
+          "region_id": "yeosu",
+          "ingredient_name": "붕장어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            6
+          ],
+          "timing_detail": "6월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-063",
+          "region_id": "yeosu",
+          "ingredient_name": "숭어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            6
+          ],
+          "timing_detail": "6월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-064",
+          "region_id": "yeosu",
+          "ingredient_name": "농어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            6
+          ],
+          "timing_detail": "6월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-065",
+          "region_id": "yeosu",
+          "ingredient_name": "붕장어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            7
+          ],
+          "timing_detail": "7월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-066",
+          "region_id": "yeosu",
+          "ingredient_name": "전어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            7
+          ],
+          "timing_detail": "7월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-067",
+          "region_id": "yeosu",
+          "ingredient_name": "홍합",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            7
+          ],
+          "timing_detail": "7월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-068",
+          "region_id": "yeosu",
+          "ingredient_name": "붕장어",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            8
+          ],
+          "timing_detail": "8월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-069",
+          "region_id": "yeosu",
+          "ingredient_name": "조기",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            9
+          ],
+          "timing_detail": "9월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-070",
+          "region_id": "yeosu",
+          "ingredient_name": "낙지",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            10
+          ],
+          "timing_detail": "10월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-071",
+          "region_id": "yeosu",
+          "ingredient_name": "삼치",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            11
+          ],
+          "timing_detail": "11월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-072",
+          "region_id": "yeosu",
+          "ingredient_name": "메기",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-073",
+          "region_id": "yeosu",
+          "ingredient_name": "아귀",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-074",
+          "region_id": "yeosu",
+          "ingredient_name": "낙지",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-075",
+          "region_id": "yeosu",
+          "ingredient_name": "새조개",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-076",
+          "region_id": "yeosu",
+          "ingredient_name": "꼬막",
+          "category": "해산물",
+          "exact_core_food_id": null,
+          "evidence_type": "official_local_season_table",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "여수시 섬 음식 백서의 여수 인근 월별 제철 해산물 표",
+          "source_urls": [
+            "https://yeosuexpo2026.or.kr/storage/board/zhs/2025/12/09/BOARD_ATTACH_17652427922281.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-092",
+          "region_id": "yeosu",
+          "ingredient_name": "유자",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            11
+          ],
+          "timing_detail": "11월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=11&tabCode=1",
+            "https://www.yeosu.go.kr/agr/info/specialty?idx=142707&mode=view"
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "jeonju",
+      "region_name": "전주",
+      "count": 10,
+      "records": [
+        {
+          "evidence_id": "season-013",
+          "region_id": "jeonju",
+          "ingredient_name": "배",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            9,
+            10
+          ],
+          "timing_detail": "9월~10월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "전주시의 5대 농산물 소개에 있는 전주 배 수확기",
+          "source_urls": [
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-014",
+          "region_id": "jeonju",
+          "ingredient_name": "복숭아",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "timing_detail": "6월 하순~9월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "전주시의 지역 농산물 안내 및 복숭아 수확 시기 보도자료",
+          "source_urls": [
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46",
+            "https://www.jeonju.go.kr/planweb/board/view.9is?boardUid=ff8080818b5bc5cf018ba8ca7216641f&contentUid=ff8080818990c349018b041a87fe3960&dataUid=9be517a7556d27040155ec870e1a05ab&page=2619&subPath="
+          ]
+        },
+        {
+          "evidence_id": "season-015",
+          "region_id": "jeonju",
+          "ingredient_name": "복숭아",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "official_weekly_feature",
+          "months": [
+            8
+          ],
+          "timing_detail": "8월 13일자 제철 농산물 소개",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "KAMIS 원문은 제철 품목을 소개하고, 별도 전주시 자료가 산지를 확인한다.",
+          "source_urls": [
+            "https://www.kamis.or.kr/customer/trend/product/product.do?action=detail&brdctsno=477519&pagenum=2&search_keyword=&search_option=",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-016",
+          "region_id": "jeonju",
+          "ingredient_name": "미나리",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "전주시 농산물 소개에서 전주 미나리의 지역 재배를 확인",
+          "source_urls": [
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-077",
+          "region_id": "jeonju",
+          "ingredient_name": "미나리",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            1
+          ],
+          "timing_detail": "1월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=1&tabCode=1",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-079",
+          "region_id": "jeonju",
+          "ingredient_name": "미나리",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            4
+          ],
+          "timing_detail": "4월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=4&tabCode=1",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-082",
+          "region_id": "jeonju",
+          "ingredient_name": "복숭아",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            7
+          ],
+          "timing_detail": "7월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=7&tabCode=1",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-084",
+          "region_id": "jeonju",
+          "ingredient_name": "복숭아",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            8
+          ],
+          "timing_detail": "8월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=8&tabCode=1",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-085",
+          "region_id": "jeonju",
+          "ingredient_name": "배",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            9
+          ],
+          "timing_detail": "9월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=9&tabCode=1",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        },
+        {
+          "evidence_id": "season-088",
+          "region_id": "jeonju",
+          "ingredient_name": "배",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            10
+          ],
+          "timing_detail": "10월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=10&tabCode=1",
+            "https://jeonju.go.kr/deokjingu/index.9is?contentUid=ff8080818990c349018b041ab6d53b46"
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "andong",
+      "region_name": "안동",
+      "count": 8,
+      "records": [
+        {
+          "evidence_id": "season-017",
+          "region_id": "andong",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_harvest_experience",
+          "months": [
+            10,
+            11
+          ],
+          "timing_detail": "10월~11월",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "안동시 농업기술센터가 안내한 길안면 천지갑산마을 사과 따기 프로그램",
+          "source_urls": [
+            "https://www.andong.go.kr/agritec/contents.do?mId=0502030400"
+          ]
+        },
+        {
+          "evidence_id": "season-018",
+          "region_id": "andong",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "wholesale_observation",
+          "months": [
+            10
+          ],
+          "timing_detail": "2026-10-29",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "안동시 농수산물도매시장에 안동시 출하지로 등록된 감홍 거래 관측",
+          "source_urls": [
+            "https://www.andong.go.kr/market/main.do"
+          ]
+        },
+        {
+          "evidence_id": "season-019",
+          "region_id": "andong",
+          "ingredient_name": "고구마",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_harvest_experience",
+          "months": [
+            9,
+            10
+          ],
+          "timing_detail": "9월~10월",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "안동시 농업기술센터가 안내한 천지갑산마을 고구마·땅콩 캐기 프로그램",
+          "source_urls": [
+            "https://www.andong.go.kr/agritec/contents.do?mId=0502030400"
+          ]
+        },
+        {
+          "evidence_id": "season-029",
+          "region_id": "andong",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "local_variety_harvest",
+          "months": [
+            9
+          ],
+          "timing_detail": "9월 중·하순",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "안동시가 재배단지를 조성한 감로 사과 품종의 수확기",
+          "source_urls": [
+            "https://www.fmtv.co.kr/news/190945",
+            "https://www.andong.go.kr/agritec/contents.do?mId=0502030400"
+          ]
+        },
+        {
+          "evidence_id": "season-030",
+          "region_id": "andong",
+          "ingredient_name": "딸기",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "farm_harvest_observation",
+          "months": [
+            1,
+            2,
+            3,
+            12
+          ],
+          "timing_detail": "12월~3월",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "안동시 남후면 딸기 재배 농가를 인터뷰한 기사에 실린 수확 일정",
+          "source_urls": [
+            "https://www.wrn.kr/Files/Pdfdata/wrn202102.pdf"
+          ]
+        },
+        {
+          "evidence_id": "season-086",
+          "region_id": "andong",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            9
+          ],
+          "timing_detail": "9월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=9&tabCode=1",
+            "https://www.andong.go.kr/agritec/contents.do?mId=0502030400"
+          ]
+        },
+        {
+          "evidence_id": "season-089",
+          "region_id": "andong",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            10
+          ],
+          "timing_detail": "10월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=10&tabCode=1",
+            "https://www.andong.go.kr/agritec/contents.do?mId=0502030400"
+          ]
+        },
+        {
+          "evidence_id": "season-094",
+          "region_id": "andong",
+          "ingredient_name": "고구마",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            12
+          ],
+          "timing_detail": "12월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=12&tabCode=1",
+            "https://www.andong.go.kr/agritec/contents.do?mId=0502030400"
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "danyang",
+      "region_name": "단양",
+      "count": 11,
+      "records": [
+        {
+          "evidence_id": "season-020",
+          "region_id": "danyang",
+          "ingredient_name": "아로니아",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "단양군 관광포털의 단양산 아로니아 안내",
+          "source_urls": [
+            "https://www.danyang.go.kr/tour/1949"
+          ]
+        },
+        {
+          "evidence_id": "season-021",
+          "region_id": "danyang",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "단양군 농특산물 목록의 소백산죽령사과",
+          "source_urls": [
+            "https://www.danyang.go.kr/refarm/1640"
+          ]
+        },
+        {
+          "evidence_id": "season-022",
+          "region_id": "danyang",
+          "ingredient_name": "수박",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "단양군 농특산물 목록의 어상천수박",
+          "source_urls": [
+            "https://www.danyang.go.kr/refarm/1640"
+          ]
+        },
+        {
+          "evidence_id": "season-023",
+          "region_id": "danyang",
+          "ingredient_name": "오미자",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "production_area",
+          "months": [],
+          "timing_detail": null,
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "단양군 농업기술센터와 단양읍 마조리 자료에 있는 지역 생산",
+          "source_urls": [
+            "https://www.danyang.go.kr/town/329",
+            "https://www.danyang.go.kr/atec/596"
+          ]
+        },
+        {
+          "evidence_id": "season-024",
+          "region_id": "danyang",
+          "ingredient_name": "마늘",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            6
+          ],
+          "timing_detail": "6월 하지 전후",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "단양군 농특산물 안내와 단양군 취재 결과에서 확인한 지역 마늘 수확기",
+          "source_urls": [
+            "https://www.danyang.go.kr/atec/596",
+            "https://www.khan.co.kr/article/202606181440001"
+          ]
+        },
+        {
+          "evidence_id": "season-031",
+          "region_id": "danyang",
+          "ingredient_name": "오미자",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "local_harvest",
+          "months": [
+            9
+          ],
+          "timing_detail": "9월",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "단양군의 지역 생산 자료와 2022·2023년 9월 수확 취재를 교차 확인",
+          "source_urls": [
+            "https://www.danyang.go.kr/town/329",
+            "https://www.newsis.com/view/NISX20220921_0002020942",
+            "https://www.newspim.com/news/view/20230913000037"
+          ]
+        },
+        {
+          "evidence_id": "season-032",
+          "region_id": "danyang",
+          "ingredient_name": "수박",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "local_shipping_season",
+          "months": [
+            6,
+            7,
+            8
+          ],
+          "timing_detail": "6월 22일~8월 5일(2026년 공동출하, 전년 동기 비교)",
+          "counts_as_local_season_evidence": true,
+          "evidence_summary": "단양 어상천 수박의 지역산 확인과 여름 출하기 자료. 날짜 범위는 2026년 실적.",
+          "source_urls": [
+            "https://www.danyang.go.kr/refarm/1640",
+            "https://www.inews24.com/view/wnrd/2006763",
+            "https://www.news1.kr/amp/local/sejong-chungbuk/6295131"
+          ]
+        },
+        {
+          "evidence_id": "season-081",
+          "region_id": "danyang",
+          "ingredient_name": "마늘",
+          "category": "채소/나물",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            5
+          ],
+          "timing_detail": "5월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=5&tabCode=1",
+            "https://www.danyang.go.kr/atec/596"
+          ]
+        },
+        {
+          "evidence_id": "season-083",
+          "region_id": "danyang",
+          "ingredient_name": "수박",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            7
+          ],
+          "timing_detail": "7월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=7&tabCode=1",
+            "https://www.danyang.go.kr/refarm/1640"
+          ]
+        },
+        {
+          "evidence_id": "season-087",
+          "region_id": "danyang",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            9
+          ],
+          "timing_detail": "9월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=9&tabCode=1",
+            "https://www.danyang.go.kr/refarm/1640"
+          ]
+        },
+        {
+          "evidence_id": "season-090",
+          "region_id": "danyang",
+          "ingredient_name": "사과",
+          "category": "과일",
+          "exact_core_food_id": null,
+          "evidence_type": "national_monthly_feature",
+          "months": [
+            10
+          ],
+          "timing_detail": "10월의 식재료",
+          "counts_as_local_season_evidence": false,
+          "evidence_summary": "농사로의 월별 소개와 지역 자료의 품목을 연결. 지역 수확월은 별도 근거 필요.",
+          "source_urls": [
+            "https://www.nongsaro.go.kr/mfood/kfi/foodMonth/list?dtlCode=3&menuId=PS03924&month=10&tabCode=1",
+            "https://www.danyang.go.kr/refarm/1640"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3769 @@
+{
+  "schema_version": "1.0",
+  "compiled_at": "2026-11-28",
+  "region_scope": {
+    "busan": "부산",
+    "gangneung": "강릉",
+    "yeosu": "여수",
+    "jeonju": "전주",
+    "andong": "안동",
+    "danyang": "단양"
+  },
+  "count": 181,
+  "by_region": [
+    {
+      "region_id": "busan",
+      "region_name": "부산",
+      "count": 8,
+      "records": [
+        {
+          "restaurant_id": "r-7ad8a9680113d0fa",
+          "region_id": "busan",
+          "name": "국보미역 본점",
+          "address": "부산광역시 기장군 기장읍 공수1길 3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "가자미 미역국",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=2303",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "전복 미역국",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=2303",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "미역죽",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=2303",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=2303"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-36c27c7dd6797232",
+          "region_id": "busan",
+          "name": "대성갈치찌개구이",
+          "address": "부산 기장군 기장읍 대변2길 9",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "갈치찌개",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201013001000&uc_seq=2607",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201013001000&uc_seq=2607"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-ff1a71eb194f2408",
+          "region_id": "busan",
+          "name": "흙시루",
+          "address": "부산 기장군 기장읍 차성로451번길 28",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "흙시루정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=181",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "단호박오리구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=181",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=181"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-49d50c1564b08031",
+          "region_id": "busan",
+          "name": "남항횟집",
+          "address": "부산광역시 기장군 기장읍 기장해안로 572",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "멸치쌈밥세트",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2461",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "멸치물회세트",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2461",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "짚불곰장어",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2461",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "모둠회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2461",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "해물탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2461",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2461"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-0a46378ab9a7a8d9",
+          "region_id": "busan",
+          "name": "용암할매횟집",
+          "address": "부산광역시 기장군 기장읍 기장해안로 615",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "멸치회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2459",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "멸치찌개",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2459",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "갈치조림",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2459",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "멸치구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2459",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "갈치구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2459",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=2459"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-495c3c23691440fd",
+          "region_id": "busan",
+          "name": "장군멸치회촌",
+          "address": "부산광역시 기장군 기장읍 기장해안로 607",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "멸치회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c59938a8-4a54-4e2f-8990-1474a45c7c6d",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "멸치찌개",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c59938a8-4a54-4e2f-8990-1474a45c7c6d",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "멸치조림",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c59938a8-4a54-4e2f-8990-1474a45c7c6d",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "멸치튀김",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c59938a8-4a54-4e2f-8990-1474a45c7c6d",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c59938a8-4a54-4e2f-8990-1474a45c7c6d",
+            "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201002004001&uc_seq=2465"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-6bbeca6ef74daa60",
+          "region_id": "busan",
+          "name": "최선장",
+          "address": "부산 기장군 기장읍 공수해안길 27-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "전복죽",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=880",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "최선장",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=880",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=880"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-7d94d4467a422ea8",
+          "region_id": "busan",
+          "name": "해녀할매집",
+          "address": "부산 기장군 기장읍 연화2길 30-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "전복죽",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=885",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "전복철판구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=885",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.visitbusan.net/index.do?menuCd=DOM_000000201002001000&uc_seq=885"
+          ],
+          "detail": null
+        }
+      ]
+    },
+    {
+      "region_id": "gangneung",
+      "region_name": "강릉",
+      "count": 9,
+      "records": [
+        {
+          "restaurant_id": "r-259a73bab16ca2ee",
+          "region_id": "gangneung",
+          "name": "논가집옹심이",
+          "address": "강릉시 공항길30번길 4-6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "감자옹심이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.rda.go.kr/webzine/2024/06/sub2-2.html",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "장칼국수",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.rda.go.kr/webzine/2024/06/sub2-2.html",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.rda.go.kr/webzine/2024/06/sub2-2.html"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-d25da7520658e2a6",
+          "region_id": "gangneung",
+          "name": "만선감자옹심이",
+          "address": "강릉시 공항길 46",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장옹심이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.rda.go.kr/webzine/2024/06/sub2-2.html",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "들깨감자옹심이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.rda.go.kr/webzine/2024/06/sub2-2.html",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.rda.go.kr/webzine/2024/06/sub2-2.html"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-f0d3e4ddb29dbc1a",
+          "region_id": "gangneung",
+          "name": "병산감자옹심이",
+          "address": "강릉시 공항길 39-6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "칼국수옹심이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.rda.go.kr/webzine/2024/06/sub2-2.html",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "순옹심이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.rda.go.kr/webzine/2024/06/sub2-2.html",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.rda.go.kr/webzine/2024/06/sub2-2.html"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-bbf844529ea12477",
+          "region_id": "gangneung",
+          "name": "여왕개미식당",
+          "address": "강원특별자치도 강릉시 금성로23번길 4",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "감자옹심이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d63b1f4e-64cd-4882-8524-54a15092966a",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "장칼국수",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d63b1f4e-64cd-4882-8524-54a15092966a",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d63b1f4e-64cd-4882-8524-54a15092966a",
+            "https://www.koreatriptips.com/dining/1855941.html"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-d22b39f02b654818",
+          "region_id": "gangneung",
+          "name": "사천항 주문진 물회",
+          "address": "강릉시 사천면 진리항구길 49",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "물회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=42912e93-b456-4db4-ab2a-0ce1ace71445",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://access.visitkorea.or.kr/food/detail.do?cotId=42912e93-b456-4db4-ab2a-0ce1ace71445"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-044275ae6117d3cc",
+          "region_id": "gangneung",
+          "name": "해변횟집",
+          "address": "강릉시 옥계면 헌화로 437-4",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "물회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=65f13f69-896a-480f-af39-623fcbee33ef",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=65f13f69-896a-480f-af39-623fcbee33ef",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://access.visitkorea.or.kr/food/detail.do?cotId=65f13f69-896a-480f-af39-623fcbee33ef"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-0db03f375d9df97d",
+          "region_id": "gangneung",
+          "name": "해동횟집",
+          "address": "강릉시 사천면 진리해변길 133",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "대게",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=a244ee54-ae89-40e1-af2b-8b1ee90d7b54",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "자연산 활어회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=a244ee54-ae89-40e1-af2b-8b1ee90d7b54",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "홍게세트",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=a244ee54-ae89-40e1-af2b-8b1ee90d7b54",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://access.visitkorea.or.kr/food/detail.do?cotId=a244ee54-ae89-40e1-af2b-8b1ee90d7b54"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-f0f1b9a9d2dc82db",
+          "region_id": "gangneung",
+          "name": "최대게",
+          "address": "강릉시 해안로 1727-2",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "홍게",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=1b8a42f5-7317-424e-ab0a-afe496afd12b",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "대게",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=1b8a42f5-7317-424e-ab0a-afe496afd12b",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "모둠회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=1b8a42f5-7317-424e-ab0a-afe496afd12b",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "도다리회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail.do?cotId=1b8a42f5-7317-424e-ab0a-afe496afd12b",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://access.visitkorea.or.kr/food/detail.do?cotId=1b8a42f5-7317-424e-ab0a-afe496afd12b"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-7c1b3ccad4e358a6",
+          "region_id": "gangneung",
+          "name": "대영유통",
+          "address": "강릉시 주문진읍 해안로 1767",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "대게",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://access.visitkorea.or.kr/food/detail_print.do?cotId=a488ead9-32f8-426a-8a60-d47fd1cdba7e",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://access.visitkorea.or.kr/food/detail_print.do?cotId=a488ead9-32f8-426a-8a60-d47fd1cdba7e"
+          ],
+          "detail": null
+        }
+      ]
+    },
+    {
+      "region_id": "yeosu",
+      "region_name": "여수",
+      "count": 30,
+      "records": [
+        {
+          "restaurant_id": "r-ff2ec77aa4e4954c",
+          "region_id": "yeosu",
+          "name": "혜미복집",
+          "address": "여수시 중앙로 72-18",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "복지리",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "복찜",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-417d0ff1135a1221",
+          "region_id": "yeosu",
+          "name": "모모식당",
+          "address": "여수시 중앙로 72-17",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "서대회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-db5475e322a5742c",
+          "region_id": "yeosu",
+          "name": "광장미가",
+          "address": "여수시 중앙로 72-22",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장어탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "서대회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-de90859c335541a1",
+          "region_id": "yeosu",
+          "name": "해양식당",
+          "address": "여수시 중앙로 72-24",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "장어탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-7cfbfbbc1017eebc",
+          "region_id": "yeosu",
+          "name": "풍산식당",
+          "address": "여수시 중앙로 72-26",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장어탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "서대회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-f768f5d05bd84c6a",
+          "region_id": "yeosu",
+          "name": "낭만해물삼합",
+          "address": "여수시 중앙로 72-27",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "해물삼합",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_04"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-e769e359f6de610c",
+          "region_id": "yeosu",
+          "name": "동대문엽기떡볶이",
+          "address": "여수시 시청동3길 3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "떡볶이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-7f4642868b164882",
+          "region_id": "yeosu",
+          "name": "오늘, 전",
+          "address": "여수시 시청동3길 7",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "전",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "빈대떡",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-018e554b6aeded4b",
+          "region_id": "yeosu",
+          "name": "제1매운공장",
+          "address": "여수시 시청동3길 10",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "돼지갈비찜",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-897ebed7d446cf69",
+          "region_id": "yeosu",
+          "name": "옛날소머리곰탕",
+          "address": "여수시 시청동3길 14",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "곰탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-738fb732813b3f4d",
+          "region_id": "yeosu",
+          "name": "동네방네",
+          "address": "여수시 시청동3길 26",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "생선회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-d297f41224497134",
+          "region_id": "yeosu",
+          "name": "바다창고",
+          "address": "여수시 시청동3길 32",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "생선회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-c84b9617ea215ac8",
+          "region_id": "yeosu",
+          "name": "깐깐한족발",
+          "address": "여수시 시청동3길 35-12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "족발",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-cc7fdd5762179abb",
+          "region_id": "yeosu",
+          "name": "1번지마차",
+          "address": "여수시 시청동3길 35-17",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "삼합",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-6bcaa895721d13af",
+          "region_id": "yeosu",
+          "name": "라무진",
+          "address": "여수시 시청동3길 35-18",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "양갈비",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-b33f38a784441a6b",
+          "region_id": "yeosu",
+          "name": "등촌샤브칼국수",
+          "address": "여수시 선소로 29, 2층",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "칼국수",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-1f452fdde0290ea2",
+          "region_id": "yeosu",
+          "name": "원할머니보쌈",
+          "address": "여수시 선소로 35",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "보쌈",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/food/special_road/special_road_06"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-56604701776f6191",
+          "region_id": "yeosu",
+          "name": "여수게장황소식당",
+          "address": "여수시 봉산남3길 2",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-1d97b0bd158eacdd",
+          "region_id": "yeosu",
+          "name": "여수게장두꺼비게장",
+          "address": "여수시 봉산남3길 12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-be01ad8537cc918f",
+          "region_id": "yeosu",
+          "name": "호랭이게장백반",
+          "address": "여수시 봉산남3길 13",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-5a16e72ce2903e72",
+          "region_id": "yeosu",
+          "name": "깨비게장",
+          "address": "여수시 봉산남3길 23-8, 1,2층",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-eaa48f63a679f968",
+          "region_id": "yeosu",
+          "name": "성산밥집",
+          "address": "여수시 봉산남3길 23-17",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-42a36c9bfb598cb7",
+          "region_id": "yeosu",
+          "name": "등가게장",
+          "address": "여수시 봉산남4길 12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-9033c83e54d1fc68",
+          "region_id": "yeosu",
+          "name": "시누랑올케랑",
+          "address": "여수시 봉산남4길 23",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-8624d8a8d4a2da0a",
+          "region_id": "yeosu",
+          "name": "여수명동게장",
+          "address": "여수시 봉산남4길 23-26",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-f0db42b796e12cab",
+          "region_id": "yeosu",
+          "name": "청정게장촌",
+          "address": "여수시 봉산남4길 23-32",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-f8a7b4c61706ed9e",
+          "region_id": "yeosu",
+          "name": "골목집",
+          "address": "여수시 어항로 23-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "게장백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/food/special_road/special_road_02"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-0c3820aed0ad6053",
+          "region_id": "yeosu",
+          "name": "구백식당",
+          "address": "여수시 여객선터미널길 18",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "서대회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/travel/info_each_area?idx=3328&mode=view",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "갈치구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/travel/info_each_area?idx=3328&mode=view",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/travel/info_each_area?idx=3328&mode=view"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-17481e007c96e828",
+          "region_id": "yeosu",
+          "name": "대승식당",
+          "address": "여수시 진남로 6-3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "서대회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/shopping/traditional_market?idx=5248&mode=view",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "장어구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/shopping/traditional_market?idx=5248&mode=view",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "백반",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.yeosu.go.kr/tour/lodge_food/shopping/traditional_market?idx=5248&mode=view",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.yeosu.go.kr/tour/lodge_food/shopping/traditional_market?idx=5248&mode=view"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-975d14b0192c2f50",
+          "region_id": "yeosu",
+          "name": "록원장어구이",
+          "address": "여수시 대통로 84",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장어구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/citizen/food_lodge_tourist/food",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "장어탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://yeosu.go.kr/tour/lodge_food/citizen/food_lodge_tourist/food",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://yeosu.go.kr/tour/lodge_food/citizen/food_lodge_tourist/food"
+          ],
+          "detail": null
+        }
+      ]
+    },
+    {
+      "region_id": "jeonju",
+      "region_name": "전주",
+      "count": 18,
+      "records": [
+        {
+          "restaurant_id": "r-2ac9ba358801a177",
+          "region_id": "jeonju",
+          "name": "교동석갈비",
+          "address": "전주시 완산구 풍남동 태조로 26",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "전주비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": [
+                "jeonju_jeonju_bibimbap"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-64a02f2b64d506da",
+          "region_id": "jeonju",
+          "name": "만월",
+          "address": "전주시 완산구 최명희길 3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "육회비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-3b4410160eb76ff8",
+          "region_id": "jeonju",
+          "name": "동문원 콩나물국밥",
+          "address": "전주시 완산구 동문길 91",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-e3308e08f0c278c7",
+          "region_id": "jeonju",
+          "name": "풍남문비빔밥",
+          "address": "전주시 완산구 풍남문2길 53 6동 95호, 96호",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "전주비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": [
+                "jeonju_jeonju_bibimbap"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-18c7412a03390af4",
+          "region_id": "jeonju",
+          "name": "백련 시래꽃",
+          "address": "전주시 덕진구 정언신로 5",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "시래기비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-31cc475c66378d1b",
+          "region_id": "jeonju",
+          "name": "원일옥",
+          "address": "전주시 덕진구 태진로 79",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-c29182279d79fbba",
+          "region_id": "jeonju",
+          "name": "가본집",
+          "address": "전주시 덕진구 오공로 43-40 1층",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "돌솥비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-ca046d03749f450a",
+          "region_id": "jeonju",
+          "name": "터줏골",
+          "address": "전주시 덕진구 팽나무4길 12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-a137d0c91cc829cc",
+          "region_id": "jeonju",
+          "name": "정주분식",
+          "address": "전주시 덕진구 권삼득로 247-3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "돌솥비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-8ff46699e7d88de8",
+          "region_id": "jeonju",
+          "name": "목화식당",
+          "address": "전주시 덕진구 건산로 74-2",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "양푼비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-5961b6494f93e6e0",
+          "region_id": "jeonju",
+          "name": "상록수회관",
+          "address": "전주시 덕진구 가리내로 42-35",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-71f9eea072bac70e",
+          "region_id": "jeonju",
+          "name": "달세뇨분식",
+          "address": "전주시 덕진구 팔달로 330-9",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-cb7a132978034a81",
+          "region_id": "jeonju",
+          "name": "한가람",
+          "address": "전주시 덕진구 송천중앙로 51",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "육회비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-964c273cae6aa563",
+          "region_id": "jeonju",
+          "name": "큰가마",
+          "address": "전주시 완산구 노송광장로 46",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "육회비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-22db51f1e7b47a96",
+          "region_id": "jeonju",
+          "name": "전주비빔소리",
+          "address": "전주시 덕진구 건지산로 53-3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "전주비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": [
+                "jeonju_jeonju_bibimbap"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-fe060436ae960391",
+          "region_id": "jeonju",
+          "name": "두루미밥상",
+          "address": "전주시 덕진구 호성동2가 631-76",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "산나물비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-99db90a953ca05d8",
+          "region_id": "jeonju",
+          "name": "대황",
+          "address": "전주시 덕진구 만성중앙로 54-30 108호",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "육회비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-5d5a2571b08d3ecc",
+          "region_id": "jeonju",
+          "name": "총체보리한우",
+          "address": "전주시 덕진구 숲거리길 20-12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "육회비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://tour.jeonju.go.kr/index.jeonju?menuCd=DOM_000000101013001001"
+          ],
+          "detail": null
+        }
+      ]
+    },
+    {
+      "region_id": "andong",
+      "region_name": "안동",
+      "count": 14,
+      "records": [
+        {
+          "restaurant_id": "r-3225de1f5ef8b635",
+          "region_id": "andong",
+          "name": "양반밥상",
+          "address": "안동시 안기천로 18",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-63285e81bfe9ca7d",
+          "region_id": "andong",
+          "name": "일직식당",
+          "address": "안동시 경동로 676",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-01808e28d30fe34e",
+          "region_id": "andong",
+          "name": "산청식당",
+          "address": "안동시 대석3길 14-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-356fcfdc49e4864a",
+          "region_id": "andong",
+          "name": "선성미정",
+          "address": "안동시 도산면 선성5길 7",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-f2b702f673c32fc5",
+          "region_id": "andong",
+          "name": "목석원",
+          "address": "안동시 풍천면 전서로 159",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-5633b7a2d253ed24",
+          "region_id": "andong",
+          "name": "안동김대감",
+          "address": "안동시 석주로 193",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-eb21fcc63cb92f01",
+          "region_id": "andong",
+          "name": "태형식당",
+          "address": "안동시 동흥2길 15",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "간고등어",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-175e69fc6381533d",
+          "region_id": "andong",
+          "name": "헛제사밥까치구멍집",
+          "address": "안동시 석주로 203",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "헛제사밥",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-7bda78e260710d19",
+          "region_id": "andong",
+          "name": "맛50년헛제사밥",
+          "address": "안동시 석주로 201",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "헛제사밥",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-a9f76d3149f8324b",
+          "region_id": "andong",
+          "name": "제비원식당",
+          "address": "안동시 번영4길 5",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "안동보리밥",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-08c2e1c659e61b0e",
+          "region_id": "andong",
+          "name": "보문식당",
+          "address": "안동시 대안로 135",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "안동보리밥",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-7ed160888764d793",
+          "region_id": "andong",
+          "name": "수복식당",
+          "address": "안동시 번영길 30",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "안동보리밥",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-6a7b728dd68c51f7",
+          "region_id": "andong",
+          "name": "동네방네칼국수",
+          "address": "안동시 서후면 학가산온천길 23",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "안동보리밥",
+              "evidence_type": "listed_by_food_category",
+              "source_url": "https://www.tourandong.com/public/sub3/sub1.cshtml",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.tourandong.com/public/sub3/sub1.cshtml"
+          ],
+          "detail": null
+        },
+        {
+          "restaurant_id": "r-008fd103358ae45c",
+          "region_id": "andong",
+          "name": "뜰",
+          "address": "안동시 와룡면 왼마길 21-10",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "뜰정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.andong.go.kr/agritec/contents.do?mId=0306030000",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.andong.go.kr/agritec/contents.do?mId=0306030000"
+          ],
+          "detail": "공개 자료에는 예약 방식 및 최소 4인으로 안내"
+        }
+      ]
+    },
+    {
+      "region_id": "danyang",
+      "region_name": "단양",
+      "count": 102,
+      "records": [
+        {
+          "restaurant_id": "r-b27439f2c873a028",
+          "region_id": "danyang",
+          "name": "가마골",
+          "address": "단양군 가곡면 새밭로 547-8",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쑥찐빵",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-7a08a74e6ef84a71",
+          "region_id": "danyang",
+          "name": "각시터카페",
+          "address": "단양군 매포읍 적성로 39-17",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "피자",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "커피",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-25b6a55b9e4cfb44",
+          "region_id": "danyang",
+          "name": "갈매기식당",
+          "address": "단양군 대강면 단양로 74",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "흑염소전골",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-39d87cbc024b0820",
+          "region_id": "danyang",
+          "name": "감골묵촌",
+          "address": "단양군 매포읍 평동23길13",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "도토리묵밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": [
+                "danyang_dotorimuk_bap"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-71b65d83c4078cc9",
+          "region_id": "danyang",
+          "name": "강나루",
+          "address": "단양군 가곡면 남한강로 1288",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "민물매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-bb149643575500cc",
+          "region_id": "danyang",
+          "name": "강남식당",
+          "address": "단양군 단양읍 고수동굴 1길 4-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "한정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-6f9acdb16d32b9d0",
+          "region_id": "danyang",
+          "name": "개울과사람들 식당",
+          "address": "단양군 단양읍 다리안로 600-15",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "염소전골(염소한마리)",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-13de4d81fce70aad",
+          "region_id": "danyang",
+          "name": "경남식당",
+          "address": "단양군 단양읍 고수동굴길 4-8",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "매운탕(잡고기)",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://danyang.go.kr/food?page=1"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-1c8fa90424c4057f",
+          "region_id": "danyang",
+          "name": "경북식당",
+          "address": "단양군 대강면 사인암길 6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "한방 토종닭백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=1",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-dd6c1ec22823a8fe",
+          "region_id": "danyang",
+          "name": "경주식당",
+          "address": "단양군 단양읍 도전6길 14",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "밀복",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/",
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=1",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-8a5832df11ee950e",
+          "region_id": "danyang",
+          "name": "그린농원",
+          "address": "단양군 단양읍 천동4길 10-8",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=3",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-aab48c922f0de7c0",
+          "region_id": "danyang",
+          "name": "금강식당",
+          "address": "단양군 영춘면 백자1길 11",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "금강정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-b4639f6176eb1556",
+          "region_id": "danyang",
+          "name": "금문반점",
+          "address": "단양군 단양읍 중앙2로 11-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "중국음식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-5be997fdd08ad1f8",
+          "region_id": "danyang",
+          "name": "금수강산",
+          "address": "단양군 단양읍 고수동굴길 3-5",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-349acfb6208528c0",
+          "region_id": "danyang",
+          "name": "금수산산마루",
+          "address": "단양군 적성면 상학1길 123",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "홍어회무침",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-68f9b1de3ba77c4d",
+          "region_id": "danyang",
+          "name": "금수산식당",
+          "address": "단양군 적성면 상학1길 154",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "오리백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-78857061bfb1cf05",
+          "region_id": "danyang",
+          "name": "금수산한울식당",
+          "address": "단양군 적성면 상학1길 161",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "오리주물럭",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-26a1b01642e130c1",
+          "region_id": "danyang",
+          "name": "꽃거리가든",
+          "address": "단양군 단양읍 단양심곡길 24-9",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-fc14fea1f1f6c71d",
+          "region_id": "danyang",
+          "name": "끌림 돈까스맛집,라이브카페",
+          "address": "단양군 가곡면 고수재로 432-4",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://danyang.go.kr/food?page=3"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-a5228ff8a069f7d2",
+          "region_id": "danyang",
+          "name": "다원",
+          "address": "단양군 단양읍 삼봉로 172",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "마늘떡갈비",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=3",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=3",
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=3",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-b10e6184ea9f6623",
+          "region_id": "danyang",
+          "name": "또래오래",
+          "address": "단양군 단양읍 상진2로 15",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "치킨 & 피자",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=6",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-a807fcba1a8469c4",
+          "region_id": "danyang",
+          "name": "또순이한방왕족보쌈",
+          "address": "단양군 단양읍 삼봉로 274",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "한방왕족&보쌈",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=6",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-22b5d64cac6cdf15",
+          "region_id": "danyang",
+          "name": "뚜벅이하우스",
+          "address": "단양군 단양읍 다리안로 600-9",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "통돼지바베큐",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=6",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-845a23c73769d7ac",
+          "region_id": "danyang",
+          "name": "락송정",
+          "address": "단양군 단양읍 상진2길 41",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "돼지 갈비",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=6",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-d71f2102e695cf9d",
+          "region_id": "danyang",
+          "name": "만선가든",
+          "address": "단양군 단양읍 다리안로 566-12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "염소수육(포함 탕)",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=6",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-2f60ca2458b88d01",
+          "region_id": "danyang",
+          "name": "멍석갈비",
+          "address": "단양군 단양읍 별곡리 629번지",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-1f77d007db6c1194",
+          "region_id": "danyang",
+          "name": "명덕추어탕",
+          "address": "단양군 단양읍 별곡10길 11-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장어구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-44680eca28637035",
+          "region_id": "danyang",
+          "name": "명희농장가든",
+          "address": "단양군 영춘면 남천계곡로 182-8",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=8",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-28132b4124eb3e7b",
+          "region_id": "danyang",
+          "name": "민아식당",
+          "address": "단양군 단양읍 별곡10길 5",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=7",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=8",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-e896b5b503d4162b",
+          "region_id": "danyang",
+          "name": "바위집 염소",
+          "address": "단양군 단양읍 다리안로 566-12",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=7",
+            "https://danyang.go.kr/food?page=8",
+            "https://danyang.go.kr/food?page=7"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-d544a165cd401bf2",
+          "region_id": "danyang",
+          "name": "뼈다귀천국",
+          "address": "단양군 단양읍 삼봉로 161",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "감자탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://danyang.go.kr/food?page=8",
+            "https://danyang.go.kr/food?page=9"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-5a30f3e0079ee92f",
+          "region_id": "danyang",
+          "name": "사인암식당",
+          "address": "단양군 대강면 사인암길 32",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리 매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://danyang.go.kr/food?page=9"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-91587655d2486c84",
+          "region_id": "danyang",
+          "name": "산성식당",
+          "address": "단양군 영춘면 온달로 23-20",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쭈구미볶음정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://danyang.go.kr/food?page=9"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-7b300ef52df50fbc",
+          "region_id": "danyang",
+          "name": "산촌식당",
+          "address": "단양군 영춘면 구인사로 1284-3",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://danyang.go.kr/food?page=9"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-74e3c13726b0043d",
+          "region_id": "danyang",
+          "name": "삼정식당",
+          "address": "단양군 단양읍 상진2길 36",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "고추장삼겹살구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=9",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-e39ee54338a74bc6",
+          "region_id": "danyang",
+          "name": "삼진식당",
+          "address": "단양군 단성면 상선암길 34",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종닭도리탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=9",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-70fdae402236021d",
+          "region_id": "danyang",
+          "name": "삼학가든",
+          "address": "단양군 단양읍 다리안로 262",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "염소",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=9",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-e682544fee78a34a",
+          "region_id": "danyang",
+          "name": "새남식당",
+          "address": "단양군 대강면 사인암길 5",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "오리불고기",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=9",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-295e473fac613428",
+          "region_id": "danyang",
+          "name": "새밭식당",
+          "address": "단양군 가곡면 을전길 6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종닭 백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=9",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-1e985ff3c1040b51",
+          "region_id": "danyang",
+          "name": "샘골산장",
+          "address": "단양군 단양읍 다리안로 262",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "염소한마리",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=9",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=9",
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=9",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-7166e3d3338126d5",
+          "region_id": "danyang",
+          "name": "서울가든",
+          "address": "단양군 대강면 온천로 388",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종닭도리탕&백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=10",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-d3ef6955e3f421d2",
+          "region_id": "danyang",
+          "name": "서울식당",
+          "address": "단양군 단양읍 고수동굴길 4-10",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=10",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=10"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-111742f9a0be9d25",
+          "region_id": "danyang",
+          "name": "서울왕만두",
+          "address": "단양군 단양읍 도전4길 30, 102호",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "김밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=10",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=10",
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-65fe19abab9d45dc",
+          "region_id": "danyang",
+          "name": "선암가든",
+          "address": "단양군 단성면 상선암길 38",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "산채정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food/?page=10",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food/?page=10",
+            "https://danyang.go.kr/food?page=10",
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-2203e9c8dab3e30f",
+          "region_id": "danyang",
+          "name": "계절그리기",
+          "address": "단양군 단양읍 다리안로 499",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종한방백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=2",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-048335fd9b1b0f86",
+          "region_id": "danyang",
+          "name": "고향집 두부",
+          "address": "단양군 대강면 단양로 68",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "가마솥 약선 두부 정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=2",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-003fd4b330216cb0",
+          "region_id": "danyang",
+          "name": "교촌치킨 단양점",
+          "address": "단양군 단양읍 수변로 63",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-7bf97d2d07151050",
+          "region_id": "danyang",
+          "name": "구담봉식당",
+          "address": "단양군 단성면 월악로 3825-11",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리 매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=2",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-a3071ba0d7d9a4c5",
+          "region_id": "danyang",
+          "name": "군간나루",
+          "address": "단양군 가곡면 남한강로 1282",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=2",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-1105ae05783f088a",
+          "region_id": "danyang",
+          "name": "궁",
+          "address": "충청북도 단양군 매포읍 적성로 1",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-490d0a9c6dd78ad6",
+          "region_id": "danyang",
+          "name": "그곳에가면",
+          "address": "단양군 단양읍 다리안로 503",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리.메기.잡고기매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=2",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=2",
+            "https://danyang.go.kr/food?page=2"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-566fd7c842b72bee",
+          "region_id": "danyang",
+          "name": "단양 마늘빵집",
+          "address": "단양군 단양읍 도전5길 31, 113호",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-ad1094725152907d",
+          "region_id": "danyang",
+          "name": "단양강천 쏘가리",
+          "address": "단양군 단양읍 삼봉로 149",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-7f25d05b03f72d2a",
+          "region_id": "danyang",
+          "name": "단양관광호텔(식당)",
+          "address": "단양군 단양읍 삼봉로 31",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "단양관광호텔정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-fa9f1ed24fada1f3",
+          "region_id": "danyang",
+          "name": "단양두진한우명가",
+          "address": "단양군 단양읍 상진2리 1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "한우암소참숯구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-072c2d6a83adbdbc",
+          "region_id": "danyang",
+          "name": "단양소백한우마을",
+          "address": "단양군 단양읍 별곡10길 6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "한우특수부위",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "설렁탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-8f112e488eca84b6",
+          "region_id": "danyang",
+          "name": "단양쏘가리 회 매운탕",
+          "address": "단양군 단양읍 별곡10길 6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "올갱이해장국",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": [
+                "danyang_daseulgi_guk"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-7179c3568cd7bf05",
+          "region_id": "danyang",
+          "name": "단양팔각정",
+          "address": "단양군 단양읍 별곡10길 6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "팔각정수라상",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-8777514a579fcc3d",
+          "region_id": "danyang",
+          "name": "달동네순대(달동네식당)",
+          "address": "단양군 단양읍 도전5길 37 시장상가 1동 111호",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "순대",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-f2d27d35158e01f1",
+          "region_id": "danyang",
+          "name": "달샘시골밥상",
+          "address": "단양군 대강면 사인암길 50",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종닭 항방 백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://www.danyang.go.kr/food?page=4",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://www.danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=4",
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-e5ae791c7dbb36e5",
+          "region_id": "danyang",
+          "name": "양지골가든",
+          "address": "단양군 영춘면 강변로 988",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "오리백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-ecdc6a9501647af9",
+          "region_id": "danyang",
+          "name": "어무이 손칼국수",
+          "address": "단양군 가곡면 새밭로 321",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "들깨 칼국수",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-6b0cf2828190abcf",
+          "region_id": "danyang",
+          "name": "어부네회매운탕",
+          "address": "단양군 단양읍 수변로 59",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-98eeb2e10684ba2c",
+          "region_id": "danyang",
+          "name": "연화가든",
+          "address": "단양군 가곡면 남한강로 654",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "짜장면",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-f12bcabaaf1002ff",
+          "region_id": "danyang",
+          "name": "영남식당",
+          "address": "단양군 단양읍 다리안로 117-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "더덕정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-2d519b9277ca473c",
+          "region_id": "danyang",
+          "name": "영상강가든",
+          "address": "단양군 영춘면 남천계곡로 41",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "마늘상황오리백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-7f433cc4e062a150",
+          "region_id": "danyang",
+          "name": "영양일번가",
+          "address": "단양군 단양읍 별곡11길 6",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "영양전골",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-eaf2c5ce4e749947",
+          "region_id": "danyang",
+          "name": "오다가다식당",
+          "address": "단양군 단양읍 별곡5길 4",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "사태찌개",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "동태찌개",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-e9e64c46d2d2130f",
+          "region_id": "danyang",
+          "name": "오미식당",
+          "address": "단양군 단양읍 상진18길 4",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종닭백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-39d55ee5a7141568",
+          "region_id": "danyang",
+          "name": "온달동굴식당",
+          "address": "단양군 영춘면 온달로 23-18",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "더덕정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=13",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=13",
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-b4e4b52f17723df0",
+          "region_id": "danyang",
+          "name": "박쏘가리",
+          "address": "단양군 단양읍 수변로 99",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리회",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=8",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=8"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-2321e3ca22b56824",
+          "region_id": "danyang",
+          "name": "뱅가지 닭갈비",
+          "address": "단양군 단양읍 삼봉로 143-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "닭갈비",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=8",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=8"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-fa88bd5d26f07869",
+          "region_id": "danyang",
+          "name": "보성야식",
+          "address": "단양군 단양읍 도전4길 21-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "곱창전골",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=8",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=8"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-598bbdaae535ad54",
+          "region_id": "danyang",
+          "name": "보신각",
+          "address": "단양군 단양읍 별곡12길 10-14",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "염소보신수육",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=8",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=8"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-f91e729997e6932a",
+          "region_id": "danyang",
+          "name": "보운가든",
+          "address": "단양군 영춘면 구인사로 1069",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "산채정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=8",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=8"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-12ccbb8ead3b098b",
+          "region_id": "danyang",
+          "name": "복생반점",
+          "address": "단양군 단양읍 삼봉로 312",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "우동",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=8",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=8"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-79d4ab60d6231f10",
+          "region_id": "danyang",
+          "name": "왕릉숯불돼지갈비",
+          "address": "단양군 단양읍 중앙2로 13",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "돼지갈비",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-46d2714435036d46",
+          "region_id": "danyang",
+          "name": "이모야식",
+          "address": "단양군 단양읍 상진14길 8",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "감자탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-c2adfd097212949e",
+          "region_id": "danyang",
+          "name": "이화식당",
+          "address": "단양군 단양읍 도전2로 12",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "육계장",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-29f2fcda513aaf22",
+          "region_id": "danyang",
+          "name": "자연식당",
+          "address": "단양군 단양읍 별곡10길 5-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "마늘더덕주물럭",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-16573f30f026f98d",
+          "region_id": "danyang",
+          "name": "장다리식당",
+          "address": "단양군 단양읍 삼봉로 370",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장다리마늘정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-d3cfa83fb351abc5",
+          "region_id": "danyang",
+          "name": "장림산방",
+          "address": "단양군 대강면 단양로 142",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "곤드레가마솥밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-8645889c24cc7f52",
+          "region_id": "danyang",
+          "name": "장미식당",
+          "address": "단양군 영춘면 백자1길 7",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "장미한정식",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-40898d40aa80ee4b",
+          "region_id": "danyang",
+          "name": "장수목가든",
+          "address": "단양군 가곡면 대대리 587-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "흑염소. 영양탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-74616dd35db79353",
+          "region_id": "danyang",
+          "name": "장인가마솥사철탕",
+          "address": "단양군 매포읍 적성로 9-11",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "마늘오리한방백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=14",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=14"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-4df634d0f639da75",
+          "region_id": "danyang",
+          "name": "대교식당",
+          "address": "단양군 단양읍 중앙2로 9",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-7bd1dbf467f7dc3d",
+          "region_id": "danyang",
+          "name": "대교약선요리",
+          "address": "단양군 단양읍 별곡9길 15",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리회&매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-80439ec4bc86decc",
+          "region_id": "danyang",
+          "name": "대성산정육식당",
+          "address": "단양군 단양읍 상진2로 15",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "생등심(국내산 한우) 구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-09779fa39a41352d",
+          "region_id": "danyang",
+          "name": "대추나무집",
+          "address": "단양군 적성면 상학1길 144-2",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "닭도리탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-408f887a10ce329b",
+          "region_id": "danyang",
+          "name": "도락산장",
+          "address": "단양군 단성면 선암계곡로 868-17",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "한방닭백숙&옻닭",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "산채비빔밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "파전",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            },
+            {
+              "name": "산채도토리묵",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-6122b8b764696464",
+          "region_id": "danyang",
+          "name": "돌섬횟집",
+          "address": "단양군 단양읍 별곡9길 9",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리회&매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5",
+            "https://danyang.go.kr/food?page=6"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-7ee9cccfa0f86f68",
+          "region_id": "danyang",
+          "name": "돌집식당",
+          "address": "단양군 단양읍 중앙2로 11",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "더마나 곤들레솥밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=5",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=5",
+            "https://danyang.go.kr/food?page=6"
+          ],
+          "detail": "모범"
+        },
+        {
+          "restaurant_id": "r-045a0f0d670de6be",
+          "region_id": "danyang",
+          "name": "동강쏘가리",
+          "address": "단양군 단양읍 수변로 77",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "쏘가리매운탕",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=6",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=6"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-152e0a0b48eb77e3",
+          "region_id": "danyang",
+          "name": "동굴식당",
+          "address": "단양군 단양읍 고수동굴길 3",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "더덕구이",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=6",
+              "exact_core_food_ids": [
+                "deodeok_gui"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=6"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-b1409f9503fc2273",
+          "region_id": "danyang",
+          "name": "동굴왕족",
+          "address": "단양군 단양읍 별곡10길 13",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "왕족발",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=6",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=6"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-f0e13b2e526a4507",
+          "region_id": "danyang",
+          "name": "성골촌",
+          "address": "단양군 영춘면 남천4길 82",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "엄나무닭&오리백숙",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=11",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-2fa4ff97e30e0c2a",
+          "region_id": "danyang",
+          "name": "소나무집",
+          "address": "단양군 가곡면 새밭로 794",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "토종닭",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=11",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-054e31d45b242a98",
+          "region_id": "danyang",
+          "name": "소백산마루",
+          "address": "단양군 단양읍 다리안로 634",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-d0a927a6c2c4f26d",
+          "region_id": "danyang",
+          "name": "소백산묵촌",
+          "address": "단양군 단양읍 상진2길 55",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "도토리묵밥",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=11",
+              "exact_core_food_ids": [
+                "danyang_dotorimuk_bap"
+              ]
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-710280a1156c80eb",
+          "region_id": "danyang",
+          "name": "소백산장",
+          "address": "단양군 가곡면 새밭로 746",
+          "license_status": null,
+          "menus": [],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-0e55c52d5b3c0a6c",
+          "region_id": "danyang",
+          "name": "송림식육식당",
+          "address": "단양군 단양읍 상진1로 8, 1동 101호",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "생등심",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=11",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        },
+        {
+          "restaurant_id": "r-0c6a5af4b7a9b6e1",
+          "region_id": "danyang",
+          "name": "송이마을",
+          "address": "단양군 단양읍 별곡9길 7-1",
+          "license_status": null,
+          "menus": [
+            {
+              "name": "송이버섯전골",
+              "evidence_type": "tourism_menu",
+              "source_url": "https://danyang.go.kr/food?page=11",
+              "exact_core_food_ids": []
+            }
+          ],
+          "source_urls": [
+            "https://danyang.go.kr/food?page=11"
+          ],
+          "detail": "일반"
+        }
+      ]
+    }
+  ]
+}

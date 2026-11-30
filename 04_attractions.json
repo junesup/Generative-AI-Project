@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "compiled_at": "2026-11-28",
+  "region_scope": {
+    "busan": "부산",
+    "gangneung": "강릉",
+    "yeosu": "여수",
+    "jeonju": "전주",
+    "andong": "안동",
+    "danyang": "단양"
+  },
+  "count": 47,
+  "by_region": [
+    {
+      "region_id": "busan",
+      "region_name": "부산",
+      "count": 8,
+      "records": [
+        {
+          "attraction_id": "a-busan-haeundae",
+          "region_id": "busan",
+          "name": "해운대해수욕장",
+          "category": "해변",
+          "address": "부산광역시 해운대구 해운대해변로 264",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=319"
+        },
+        {
+          "attraction_id": "a-busan-gwangalli",
+          "region_id": "busan",
+          "name": "광안리해수욕장",
+          "category": "해변",
+          "address": "부산광역시 수영구 광안해변로 219",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=319"
+        },
+        {
+          "attraction_id": "a-busan-aquarium",
+          "region_id": "busan",
+          "name": "부산아쿠아리움",
+          "category": "전시·체험",
+          "address": "부산광역시 해운대구 해운대해변로 266",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=319"
+        },
+        {
+          "attraction_id": "a-busan-haedong",
+          "region_id": "busan",
+          "name": "해동용궁사",
+          "category": "사찰",
+          "address": "부산광역시 기장군 기장읍 용궁길 86",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/KR/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=261"
+        },
+        {
+          "attraction_id": "a-busan-ahopsan",
+          "region_id": "busan",
+          "name": "아홉산숲",
+          "category": "숲·산책",
+          "address": "부산광역시 기장군 철마면 미동길 37-1",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/index.busan?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=1025"
+        },
+        {
+          "attraction_id": "a-busan-jukseong",
+          "region_id": "busan",
+          "name": "죽성성당",
+          "category": "전망·촬영지",
+          "address": "부산광역시 기장군 기장읍 죽성리 134-7",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/index.busan?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=1025"
+        },
+        {
+          "attraction_id": "a-busan-gamcheon",
+          "region_id": "busan",
+          "name": "감천문화마을",
+          "category": "마을·문화",
+          "address": "부산광역시 사하구 감내2로 203",
+          "address_role": "published_location",
+          "source_url": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=365"
+        },
+        {
+          "attraction_id": "a-busan-moontan",
+          "region_id": "busan",
+          "name": "달맞이길 문탠로드",
+          "category": "산책로",
+          "address": "부산광역시 해운대구 달맞이길 190",
+          "address_role": "published_location",
+          "source_url": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000202002001000&uc_seq=319"
+        }
+      ]
+    },
+    {
+      "region_id": "gangneung",
+      "region_name": "강릉",
+      "count": 8,
+      "records": [
+        {
+          "attraction_id": "a-gangneung-ojukheon",
+          "region_id": "gangneung",
+          "name": "오죽헌",
+          "category": "역사·문화",
+          "address": "강릉시 율곡로3139번길 24",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=831c4e61-da39-44cf-9d62-f3b0136340da"
+        },
+        {
+          "attraction_id": "a-gangneung-seongyojang",
+          "region_id": "gangneung",
+          "name": "강릉 선교장",
+          "category": "역사·문화",
+          "address": "강릉시 운정길 63",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=35ae9cb5-7e76-4769-b624-78cec702dafb"
+        },
+        {
+          "attraction_id": "a-gangneung-gyeongpo",
+          "region_id": "gangneung",
+          "name": "경포해수욕장",
+          "category": "해변",
+          "address": "강릉시 창해로 514",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=843549f9-3d83-4f93-9d90-2a492ed94377"
+        },
+        {
+          "attraction_id": "a-gangneung-anmok",
+          "region_id": "gangneung",
+          "name": "안목해변",
+          "category": "해변",
+          "address": "강릉시 창해로14번길 20-1",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=f3f2367c-5e6b-4615-9cdc-2614109e5936"
+        },
+        {
+          "attraction_id": "a-gangneung-gyeongpo-aquarium",
+          "region_id": "gangneung",
+          "name": "경포아쿠아리움",
+          "category": "전시·체험",
+          "address": "강릉시 난설헌로 131",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a86049d5-1c47-4cc0-8cdf-c54ea19d95b6"
+        },
+        {
+          "attraction_id": "a-gangneung-heopark",
+          "region_id": "gangneung",
+          "name": "허균·허난설헌 기념공원",
+          "category": "공원·역사",
+          "address": "강릉시 난설헌로193번길 1-29",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=fa5eef94-d859-446f-84d3-2bd872635950"
+        },
+        {
+          "attraction_id": "a-gangneung-jeongdongjin",
+          "region_id": "gangneung",
+          "name": "정동진 모래시계공원",
+          "category": "공원",
+          "address": "강릉시 강동면 정동진리 6-2",
+          "address_role": "published_location",
+          "source_url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d2cd4cc9-7c4a-46b9-be03-69c4b439c014"
+        },
+        {
+          "attraction_id": "a-gangneung-jumunjin-market",
+          "region_id": "gangneung",
+          "name": "주문진수산시장",
+          "category": "시장",
+          "address": "강릉시 주문진읍 시장길 38",
+          "address_role": "published_location",
+          "source_url": "https://access.visitkorea.or.kr/ms/detail_print.do?cotId=ae02f9aa-a0f8-4dd2-8b5a-c6ad44b5ee61"
+        }
+      ]
+    },
+    {
+      "region_id": "yeosu",
+      "region_name": "여수",
+      "count": 8,
+      "records": [
+        {
+          "attraction_id": "a-yeosu-odongdo",
+          "region_id": "yeosu",
+          "name": "오동도",
+          "category": "섬·산책",
+          "address": "여수시 오동도로 222",
+          "address_role": "published_location",
+          "source_url": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo"
+        },
+        {
+          "attraction_id": "a-yeosu-hyangiram",
+          "region_id": "yeosu",
+          "name": "향일암",
+          "category": "사찰·전망",
+          "address": "여수시 돌산읍 향일암로 60",
+          "address_role": "published_location",
+          "source_url": "https://yeosu.go.kr/tour"
+        },
+        {
+          "attraction_id": "a-yeosu-expo",
+          "region_id": "yeosu",
+          "name": "여수세계박람회장",
+          "category": "전시·체험",
+          "address": "여수시 박람회길 1",
+          "address_role": "published_location",
+          "source_url": "https://yeosu.go.kr/tour"
+        },
+        {
+          "attraction_id": "a-yeosu-jinnamgwan",
+          "region_id": "yeosu",
+          "name": "진남관",
+          "category": "역사·문화",
+          "address": "여수시 동문로 11",
+          "address_role": "published_location",
+          "source_url": "https://www.yeosu.go.kr/tour/my_tour/re_course/recommend_course?idx=180&mode=view"
+        },
+        {
+          "attraction_id": "a-yeosu-cable-car",
+          "region_id": "yeosu",
+          "name": "여수해상케이블카",
+          "category": "전망·체험",
+          "address": "여수시 돌산읍 돌산로 3600-1",
+          "address_role": "dolsan_boarding_location",
+          "source_url": "https://www.yeosu.go.kr/tour/images/tour/download/tour_map_230407.pdf"
+        },
+        {
+          "attraction_id": "a-yeosu-hamel",
+          "region_id": "yeosu",
+          "name": "하멜전시관",
+          "category": "전시",
+          "address": "여수시 하멜로 96",
+          "address_role": "published_location",
+          "source_url": "https://www.yeosu.go.kr/tour/images/tour/download/tour_map_230407.pdf"
+        },
+        {
+          "attraction_id": "a-yeosu-night-food-street",
+          "region_id": "yeosu",
+          "name": "낭만포차거리",
+          "category": "거리·야경",
+          "address": "여수시 하멜로 102",
+          "address_role": "published_location",
+          "source_url": "https://www.yeosu.go.kr/tour/images/tour/download/tour_map_230407.pdf"
+        },
+        {
+          "attraction_id": "a-yeosu-marine-science",
+          "region_id": "yeosu",
+          "name": "해양수산과학관",
+          "category": "전시·체험",
+          "address": "여수시 돌산읍 돌산로 2876",
+          "address_role": "published_location",
+          "source_url": "https://www.yeosu.go.kr/tour/images/tour/download/tour_map_230407.pdf"
+        }
+      ]
+    },
+    {
+      "region_id": "jeonju",
+      "region_name": "전주",
+      "count": 8,
+      "records": [
+        {
+          "attraction_id": "a-jeonju-hanok",
+          "region_id": "jeonju",
+          "name": "전주한옥마을",
+          "category": "마을·문화",
+          "address": "전주시 완산구 전동성당길 110",
+          "address_role": "visitor_center",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1738&dataSid=16109&menuCd=DOM_000000101006003000&paging=ok&startPage=1"
+        },
+        {
+          "attraction_id": "a-jeonju-cathedral",
+          "region_id": "jeonju",
+          "name": "전동성당",
+          "category": "종교·역사",
+          "address": "전주시 완산구 태조로 51",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000031&dataSid=17193&menuCd=DOM_000000112009004000&paging=ok&startPage=1"
+        },
+        {
+          "attraction_id": "a-jeonju-gyeonggijeon",
+          "region_id": "jeonju",
+          "name": "경기전",
+          "category": "역사·문화",
+          "address": "전주시 완산구 태조로 44",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000031&dataSid=17193&menuCd=DOM_000000112009004000&paging=ok&startPage=1"
+        },
+        {
+          "attraction_id": "a-jeonju-omokdae",
+          "region_id": "jeonju",
+          "name": "오목대",
+          "category": "역사·전망",
+          "address": "전주시 완산구 전주천동로 55",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000031&dataSid=17193&menuCd=DOM_000000112009004000&paging=ok&startPage=1"
+        },
+        {
+          "attraction_id": "a-jeonju-pungnammun",
+          "region_id": "jeonju",
+          "name": "풍남문",
+          "category": "역사·문화",
+          "address": "전주시 완산구 풍남문3길 1",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000031&dataSid=17193&menuCd=DOM_000000112009004000&paging=ok&startPage=1"
+        },
+        {
+          "attraction_id": "a-jeonju-deokjin",
+          "region_id": "jeonju",
+          "name": "덕진공원",
+          "category": "공원",
+          "address": "전주시 덕진구 권삼득로 390",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000022&contentsSid=1&dataSid=16163&menuCd=DOM_000000101012000000&paging=ok&startPage=1"
+        },
+        {
+          "attraction_id": "a-jeonju-intangible",
+          "region_id": "jeonju",
+          "name": "국립무형유산원",
+          "category": "전시·체험",
+          "address": "전주시 완산구 서학로 95",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&contentsSid=1&dataSid=8&paging=ok&startPage=2"
+        },
+        {
+          "attraction_id": "a-jeonju-arboretum",
+          "region_id": "jeonju",
+          "name": "전주수목원",
+          "category": "수목원",
+          "address": "전주시 덕진구 번영로 462-45",
+          "address_role": "published_location",
+          "source_url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000031&dataSid=17193&menuCd=DOM_000000112009004000&paging=ok&startPage=1"
+        }
+      ]
+    },
+    {
+      "region_id": "andong",
+      "region_name": "안동",
+      "count": 7,
+      "records": [
+        {
+          "attraction_id": "a-andong-hahoe",
+          "region_id": "andong",
+          "name": "하회마을",
+          "category": "마을·문화",
+          "address": "안동시 풍천면 하회종가길 2-1",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/_cs_file_/pdfbook/82/%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%EC%95%88%EB%8F%99%EB%A6%AC%ED%94%8C%EB%A0%9B.pdf"
+        },
+        {
+          "attraction_id": "a-andong-dosan",
+          "region_id": "andong",
+          "name": "도산서원",
+          "category": "역사·문화",
+          "address": "안동시 도산면 도산서원길 154",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/_cs_file_/pdfbook/82/%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%EC%95%88%EB%8F%99%EB%A6%AC%ED%94%8C%EB%A0%9B.pdf"
+        },
+        {
+          "attraction_id": "a-andong-byeongsan",
+          "region_id": "andong",
+          "name": "병산서원",
+          "category": "역사·문화",
+          "address": "안동시 풍천면 병산길 386",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/_cs_file_/pdfbook/82/%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%EC%95%88%EB%8F%99%EB%A6%AC%ED%94%8C%EB%A0%9B.pdf"
+        },
+        {
+          "attraction_id": "a-andong-bongjeong",
+          "region_id": "andong",
+          "name": "봉정사",
+          "category": "사찰",
+          "address": "안동시 서후면 봉정사길 222",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/_cs_file_/pdfbook/82/%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%EC%95%88%EB%8F%99%EB%A6%AC%ED%94%8C%EB%A0%9B.pdf"
+        },
+        {
+          "attraction_id": "a-andong-wolyeong",
+          "region_id": "andong",
+          "name": "월영교",
+          "category": "교량·야경",
+          "address": "안동시 석주로 202",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/_cs_/board/download.cshtml/DntGfAC9R0tVziaQk1g5BLQWv66nSWTxrN3kavGCmAs/z64ZL7fR2hwrud7MmcZczz60QN4mt1wQXPVYojuq7N4/%EC%8A%A4%ED%83%AC%ED%94%84%ED%88%AC%EC%96%B4%EB%A6%AC%ED%94%8C%EB%A0%9B%EC%8B%9C%EC%95%882017%28%EC%88%98%EC%A0%954%29.pdf"
+        },
+        {
+          "attraction_id": "a-andong-museum",
+          "region_id": "andong",
+          "name": "안동시립박물관",
+          "category": "전시",
+          "address": "안동시 민속촌길 13",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/public/sub1/sub3_2.cshtml"
+        },
+        {
+          "attraction_id": "a-andong-imcheonggak",
+          "region_id": "andong",
+          "name": "임청각",
+          "category": "역사·문화",
+          "address": "안동시 임청각길 63",
+          "address_role": "published_location",
+          "source_url": "https://www.tourandong.com/public/sub5/sub8.cshtml?id=844&page=8&search=&searchKey=1"
+        }
+      ]
+    },
+    {
+      "region_id": "danyang",
+      "region_name": "단양",
+      "count": 8,
+      "records": [
+        {
+          "attraction_id": "a-danyang-dodam",
+          "region_id": "danyang",
+          "name": "도담삼봉",
+          "category": "자연경관",
+          "address": "단양군 매포읍 삼봉로 644",
+          "address_role": "published_location",
+          "source_url": "https://danyang.go.kr/tour/1983?chathead=%EB%AC%B8%ED%99%94%EC%9E%AC&page=1"
+        },
+        {
+          "attraction_id": "a-danyang-skywalk",
+          "region_id": "danyang",
+          "name": "만천하스카이워크",
+          "category": "전망·체험",
+          "address": "단양군 적성면 옷바위길 10",
+          "address_role": "published_location",
+          "source_url": "https://www.danyang.go.kr/tour/1926?chathead=%EA%B4%80%EA%B4%91%EC%A7%80"
+        },
+        {
+          "attraction_id": "a-danyang-gosu",
+          "region_id": "danyang",
+          "name": "고수동굴",
+          "category": "동굴",
+          "address": "단양군 단양읍 고수동굴길 8",
+          "address_role": "published_location",
+          "source_url": "https://danyang.go.kr/tour/1983?chathead=%EB%AC%B8%ED%99%94%EC%9E%AC&page=1"
+        },
+        {
+          "attraction_id": "a-danyang-aquarium",
+          "region_id": "danyang",
+          "name": "다누리아쿠아리움",
+          "category": "전시·체험",
+          "address": "단양군 단양읍 수변로 111",
+          "address_role": "published_location",
+          "source_url": "https://www.danyang.go.kr/aquarium/1109"
+        },
+        {
+          "attraction_id": "a-danyang-suyanggae",
+          "region_id": "danyang",
+          "name": "수양개 빛터널",
+          "category": "전시·야경",
+          "address": "단양군 적성면 수양개유적로 390",
+          "address_role": "published_location",
+          "source_url": "https://www.danyang.go.kr/tour/1926?chathead=%EA%B4%80%EA%B4%91%EC%A7%80"
+        },
+        {
+          "attraction_id": "a-danyang-ondal",
+          "region_id": "danyang",
+          "name": "온달관광지",
+          "category": "역사·체험",
+          "address": "단양군 영춘면 온달로 23",
+          "address_role": "published_location",
+          "source_url": "https://www.danyang.go.kr/tour/1926?chathead=%EA%B4%80%EA%B4%91%EC%A7%80"
+        },
+        {
+          "attraction_id": "a-danyang-darian",
+          "region_id": "danyang",
+          "name": "다리안관광지",
+          "category": "자연·휴양",
+          "address": "단양군 단양읍 소백산등산길 12",
+          "address_role": "published_location",
+          "source_url": "https://www.danyang.go.kr/tour/1926?chathead=%EA%B4%80%EA%B4%91%EC%A7%80"
+        },
+        {
+          "attraction_id": "a-danyang-sainam",
+          "region_id": "danyang",
+          "name": "사인암",
+          "category": "자연경관",
+          "address": "단양군 대강면 사인암길 33",
+          "address_role": "published_location",
+          "source_url": "https://danyang.go.kr/tour/1983?chathead=%EB%AC%B8%ED%99%94%EC%9E%AC&page=1"
+        }
+      ]
+    }
+  ]
+}

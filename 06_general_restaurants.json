@@ -1,0 +1,1411 @@
+{
+  "schema_version": "1.0",
+  "compiled_at": "2026-11-28",
+  "dataset_role": "general_restaurant_fallback",
+  "seasonal_claim": false,
+  "region_scope": {
+    "busan": "부산",
+    "gangneung": "강릉",
+    "yeosu": "여수",
+    "jeonju": "전주",
+    "andong": "안동",
+    "danyang": "단양"
+  },
+  "count": 30,
+  "recommendation_policy": {
+    "trigger": "제철 근거를 충족하는 지역 추천이 부족할 때 일반 미식 대안으로 사용.",
+    "region_selection": "조건에 맞는 서로 다른 지역에서 최대 3곳을 제시. 제철 후보와 섞을 경우 이미 제시된 지역을 피함.",
+    "user_label": "일반 음식점 추천",
+    "months_meaning": "월과 무관한 일반 메뉴에 대한 검색 대상 월. 운영시간 또는 방문일 영업·판매 확인을 뜻하지 않음.",
+    "food_constraints": "알레르기, 채식, 특정 음식 등의 요청 조건은 메뉴 근거로 검증. 일반 음식점 수로 조건별 충족을 추정하지 않음.",
+    "coverage_rule": "한 지역에 일반 음식점 후보가 최소 3곳 있어야 해당 지역을 월별 집계에 포함."
+  },
+  "monthly_coverage": [
+    {
+      "month": 1,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 2,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 3,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 4,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 5,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 6,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 7,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 8,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 9,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 10,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 11,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    },
+    {
+      "month": 12,
+      "eligible_region_ids": [
+        "busan",
+        "gangneung",
+        "yeosu",
+        "jeonju",
+        "andong",
+        "danyang"
+      ],
+      "eligible_region_count": 6,
+      "restaurant_counts": {
+        "busan": 5,
+        "gangneung": 5,
+        "yeosu": 5,
+        "jeonju": 5,
+        "andong": 5,
+        "danyang": 5
+      },
+      "meets_three_region_target": true
+    }
+  ],
+  "by_region": [
+    {
+      "region_id": "busan",
+      "region_name": "부산",
+      "count": 5,
+      "records": [
+        {
+          "restaurant_id": "general-97c64ad74ac66b5b",
+          "region_id": "busan",
+          "name": "가야할매 밀면",
+          "address": "부산광역시 연제구 월드컵대로145번길 32",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "밀면"
+            },
+            {
+              "name": "비빔면"
+            },
+            {
+              "name": "손만두"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=0daf2bc2-dfda-4b52-94d9-923d9ab8218c"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-bba34d20931fe0c3",
+          "region_id": "busan",
+          "name": "양산집",
+          "address": "부산광역시 중구 중구로47번길 30",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "돼지국밥"
+            },
+            {
+              "name": "수육백반"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=6579162c-5e38-491c-965f-0fc1ad0967cd"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-ce50299e6ab0040a",
+          "region_id": "busan",
+          "name": "양산왕돼지국밥",
+          "address": "부산광역시 해운대구 재반로 70",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "돼지국밥"
+            },
+            {
+              "name": "순대국밥"
+            },
+            {
+              "name": "수육백반"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=3796dc2a-a503-4b06-bc8d-b37cc19f5d9d"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-75e8dcbbef6215cf",
+          "region_id": "busan",
+          "name": "내호냉면",
+          "address": "부산광역시 남구 우암번영로26번길 17",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "냉면"
+            },
+            {
+              "name": "밀면"
+            },
+            {
+              "name": "비빔밀면"
+            },
+            {
+              "name": "만두"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "비짓부산",
+              "url": "https://www.visitbusan.net/index.busan?menuCd=DOM_000000201002004001&uc_seq=2428"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-14f545d8b3528e24",
+          "region_id": "busan",
+          "name": "시골한방돼지국밥 하단점",
+          "address": "부산광역시 사하구 낙동남로 1402",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "돼지국밥"
+            },
+            {
+              "name": "수육백반"
+            },
+            {
+              "name": "돼지수육"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/cos/detail.do?cotId=341bd0b5-b872-43c9-9be4-ebcc6d70fedc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "gangneung",
+      "region_name": "강릉",
+      "count": 5,
+      "records": [
+        {
+          "restaurant_id": "general-3d208d2019e742a5",
+          "region_id": "gangneung",
+          "name": "고씨네 동해막국수 강문본점",
+          "address": "강원특별자치도 강릉시 창해로350번길 25",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "메밀막국수"
+            },
+            {
+              "name": "순두부칼국수"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=1a6ae002-7ec8-454f-a5b8-bb95764db22f"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-27e7e0a4c92fb979",
+          "region_id": "gangneung",
+          "name": "동일장칼국수",
+          "address": "강원특별자치도 강릉시 강변로534번길 61",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "장칼국수"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=678271e9-7bfa-4538-b643-5312ba4b275d"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-f42ce268d0851e54",
+          "region_id": "gangneung",
+          "name": "초당할머니순두부",
+          "address": "강원특별자치도 강릉시 초당순두부길 77",
+          "cuisine": "두부요리",
+          "menus": [
+            {
+              "name": "순두부백반"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=103742f2-74b8-4a58-a870-7e238929c240"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-44e6c0e9542c8819",
+          "region_id": "gangneung",
+          "name": "임계식당",
+          "address": "강원특별자치도 강릉시 중앙시장길 22-2",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "소머리국밥"
+            },
+            {
+              "name": "돼지국밥"
+            },
+            {
+              "name": "닭국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=036029c3-9239-4078-95c3-84ac09eb7ae9"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-cd219cc00f0ec051",
+          "region_id": "gangneung",
+          "name": "효주원",
+          "address": "강원특별자치도 강릉시 강릉대로211번길 1",
+          "cuisine": "중식",
+          "menus": [
+            {
+              "name": "짜장면"
+            },
+            {
+              "name": "짬뽕"
+            },
+            {
+              "name": "간짜장"
+            },
+            {
+              "name": "탕수육"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=c40aa699-dbd5-42b5-9dd4-87c825894bde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "yeosu",
+      "region_name": "여수",
+      "count": 5,
+      "records": [
+        {
+          "restaurant_id": "general-39f5a4481a9bdd27",
+          "region_id": "yeosu",
+          "name": "강남집",
+          "address": "여수시 학동6길 1 1층",
+          "cuisine": "두부요리",
+          "menus": [
+            {
+              "name": "순두부"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=b52b027d-b0b3-46fa-b0b5-64163aea3bb2"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-af7acd61d6d7e930",
+          "region_id": "yeosu",
+          "name": "유신해물칼국수",
+          "address": "여수시 도원로 248-1",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "해물칼국수"
+            },
+            {
+              "name": "영양들깨칼국수"
+            },
+            {
+              "name": "고기만두"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "여수관광문화",
+              "url": "https://yeosu.go.kr/tour/lodge_food/food/group_restaurant/praise?idx=4833&mode=foodView"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-97d6d48e4a774abe",
+          "region_id": "yeosu",
+          "name": "다담골면옥",
+          "address": "여수시 시청동1길 35",
+          "cuisine": "면요리·탕",
+          "menus": [
+            {
+              "name": "냉면"
+            },
+            {
+              "name": "갈비탕"
+            },
+            {
+              "name": "설렁탕"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "여수관광문화",
+              "url": "https://www.yeosu.go.kr/tour/lodge_food/food/group_restaurant/alone"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-9973fb90b56c172e",
+          "region_id": "yeosu",
+          "name": "내가 조선의 국밥이다 무선점",
+          "address": "여수시 화산로 117 1층",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "모듬국밥"
+            },
+            {
+              "name": "순대국밥"
+            },
+            {
+              "name": "황태국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "여수관광문화",
+              "url": "https://yeosu.go.kr/tour/lodge_food/food/group_food/korean?idx=5345&mode=foodView"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-d2e2e5e535e38c8b",
+          "region_id": "yeosu",
+          "name": "들깨나라칼국수",
+          "address": "여수시 망마로 89",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "들깨칼국수"
+            },
+            {
+              "name": "들깨수제비"
+            },
+            {
+              "name": "바지락칼국수"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "여수관광문화",
+              "url": "https://www.yeosu.go.kr/tour/lodge_food/food/group_restaurant/praise?idx=3371&mode=foodView"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "jeonju",
+      "region_name": "전주",
+      "count": 5,
+      "records": [
+        {
+          "restaurant_id": "general-fc29b1740c7cdf6a",
+          "region_id": "jeonju",
+          "name": "전주 왱이콩나물국밥전문점",
+          "address": "전북특별자치도 전주시 완산구 동문길 88",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "콩나물국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=81af83ac-5e26-4b8e-92cc-0eb96c1b8ef7"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-c6215fa61d79e1ef",
+          "region_id": "jeonju",
+          "name": "현대옥 본점",
+          "address": "전북특별자치도 전주시 완산구 화산천변2길 7-4",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "콩나물국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=ae11ce22-1ed3-4b39-b3f6-c9c823f09e8d"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-eefca32a1533e2ee",
+          "region_id": "jeonju",
+          "name": "삼일관",
+          "address": "전북특별자치도 전주시 완산구 전주객사2길 20",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "콩나물국밥"
+            },
+            {
+              "name": "선지국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=3403adb4-0828-4bc2-92d7-1424b8fb939b"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-15c014eb7993ec14",
+          "region_id": "jeonju",
+          "name": "태평집",
+          "address": "전북특별자치도 전주시 덕진구 조경단로 3-6",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "소바"
+            },
+            {
+              "name": "비빔소바"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://access.visitkorea.or.kr/food/detail.do?cotId=bdb67cae-d074-4f3b-8c43-663714b08e70"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-419a897383702d2a",
+          "region_id": "jeonju",
+          "name": "베테랑칼국수",
+          "address": "전주시 완산구 경기전길 135",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "칼국수"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "비짓전주",
+              "url": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000023&dataSid=16226&menuCd=DOM_000000112001000000&paging=ok&searchType=DATA_TITLE&startPage=1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "andong",
+      "region_name": "안동",
+      "count": 5,
+      "records": [
+        {
+          "restaurant_id": "general-99aa745f464e68d4",
+          "region_id": "andong",
+          "name": "시골장터국밥숯불구이",
+          "address": "경상북도 안동시 음식의길 32-3",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=49474"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-3123681da23f1406",
+          "region_id": "andong",
+          "name": "옥야식당",
+          "address": "경상북도 안동시 중앙시장길 7",
+          "cuisine": "국밥",
+          "menus": [
+            {
+              "name": "선지국밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=42b4e224-0e8a-4ff2-b4ef-69c98336a758&temp="
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-125640f8e4714c91",
+          "region_id": "andong",
+          "name": "안동신세계찜닭",
+          "address": "경상북도 안동시 번영길 10",
+          "cuisine": "찜닭",
+          "menus": [
+            {
+              "name": "안동찜닭"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=216943"
+            },
+            {
+              "publisher": "안동관광",
+              "url": "https://new.tourandong.com/public/sub3/sub1.cshtml"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-1ece467761a4d0a5",
+          "region_id": "andong",
+          "name": "경상도추어탕",
+          "address": "경상북도 안동시 태사길 23-3",
+          "cuisine": "탕",
+          "menus": [
+            {
+              "name": "추어탕"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=42b4e224-0e8a-4ff2-b4ef-69c98336a758&temp="
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-98a4e273b3871ba7",
+          "region_id": "andong",
+          "name": "뉴서울갈비",
+          "address": "경상북도 안동시 음식의길 10",
+          "cuisine": "구이",
+          "menus": [
+            {
+              "name": "갈비"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "한국관광공사",
+              "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=42b4e224-0e8a-4ff2-b4ef-69c98336a758&temp="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region_id": "danyang",
+      "region_name": "단양",
+      "count": 5,
+      "records": [
+        {
+          "restaurant_id": "general-c36e62ecd42094ba",
+          "region_id": "danyang",
+          "name": "전원회관",
+          "address": "충청북도 단양군 단양읍 중앙1로 42",
+          "cuisine": "솥밥·정식",
+          "menus": [
+            {
+              "name": "마늘산채떡갈비"
+            },
+            {
+              "name": "마늘영양돌솥밥"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "단양군 맛집",
+              "url": "https://danyang.go.kr/food/jeonwon"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-4c3540c7e2af8976",
+          "region_id": "danyang",
+          "name": "마느리막국수",
+          "address": "충청북도 단양군 단양읍 삼봉로 79",
+          "cuisine": "면요리",
+          "menus": [
+            {
+              "name": "물막국수"
+            },
+            {
+              "name": "물비빔막국수"
+            },
+            {
+              "name": "석갈비"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "충북나드리",
+              "url": "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=77&searchMainSe=FOOD&tourNo=2802"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-b69d9bde7ec4e10a",
+          "region_id": "danyang",
+          "name": "백향담",
+          "address": "충청북도 단양군 단양읍 수변로 79 2층",
+          "cuisine": "구이·면요리",
+          "menus": [
+            {
+              "name": "마늘석갈비"
+            },
+            {
+              "name": "수제떡갈비"
+            },
+            {
+              "name": "단양물막국수"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "충북나드리",
+              "url": "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=77&searchMainSe=FOOD&tourNo=2796"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-3c190c71eb897e94",
+          "region_id": "danyang",
+          "name": "가연",
+          "address": "충청북도 단양군 단양읍 삼봉로 87",
+          "cuisine": "정식",
+          "menus": [
+            {
+              "name": "수제 마늘 떡갈비"
+            },
+            {
+              "name": "갈비탕"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "충북나드리",
+              "url": "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=77&searchMainSe=FOOD&tourNo=2545"
+            }
+          ]
+        },
+        {
+          "restaurant_id": "general-518b820dd1e6a866",
+          "region_id": "danyang",
+          "name": "청호식당",
+          "address": "충청북도 단양군 매포읍 삼봉로 644-13",
+          "cuisine": "한식",
+          "menus": [
+            {
+              "name": "더덕구이"
+            }
+          ],
+          "recommendation_months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "license_status": null,
+          "sources": [
+            {
+              "publisher": "충북나드리",
+              "url": "https://tour.chungbuk.go.kr/www/selectTourCntnts.do?key=77&searchMainSe=FOOD&tourNo=2044"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
